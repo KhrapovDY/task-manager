@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.env
+.env.*
+users.db*
+session.key
